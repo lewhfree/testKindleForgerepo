@@ -1,0 +1,10 @@
+[
+    {
+        "name": "test",
+        "uri": "test",
+        "description": "test",
+        "author": "lewhfree",
+        "ABI": ["hf", "sf"],
+        "dependencies": []
+    }
+]
